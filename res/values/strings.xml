@@ -1,0 +1,9 @@
+﻿<resources>
+    <string name="app_name">存储分析</string>
+    <string name="scan">扫描内置存储</string>
+    <string name="pick_folder">选择文件夹</string>
+    <string name="up">返回上一级</string>
+    <string name="ready">选择存储位置开始分析</string>
+    <string name="no_permission">没有存储访问权限，请授权后重试。</string>
+    <string name="path_label">路径: %1$s</string>
+</resources>
